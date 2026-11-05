@@ -13,8 +13,13 @@ export const routes: Routes = [
     children: [
       {
         path: '',
-        loadComponent: () => import('./placeholder-main/placeholder-main'),
-        title: 'Main',
+        loadComponent: () => import('./dashboard/dashboard'),
+        title: 'Bugtracker Dashboard',
+      },
+      {
+        path: 'users/:id',
+        loadComponent: () => import('./user-profile/user-profile'),
+        title: 'User profile',
       },
     ],
   },

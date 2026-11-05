@@ -9,6 +9,12 @@
 @import "tailwindcss/preflight.css" layer(base);
 @import "tailwindcss/utilities.css" layer(utilities);
 
+/*@import '@taiga-ui/styles/utils';*/
+
 * {
   --tui-theme-color: var(--tui-background-base-alt);
+  --tui-background-accent-1: #0900ab;
+  --tui-background-accent-1-hover: #af004b;
+  --tui-background-accent-1-pressed: #6e14ef;
+  --tui-text-primary-on-accent-1: #fff;
 }

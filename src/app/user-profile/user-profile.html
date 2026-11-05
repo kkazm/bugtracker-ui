@@ -1,0 +1,29 @@
+<!--
+<div>
+  <select (change)="updateSort($event)">
+    <option value="price">Price</option>
+    <option value="name">Name</option>
+  </select>
+</div>
+-->
+
+<div class="mx-15 my-10">
+  <header [tuiHeader]="'h2'">
+    <!-- Giving [tuiHeader] binding time to apply and provide proper default size for children -->
+    @if (true) {
+      <hgroup tuiTitle>
+        <h2>Username</h2>
+        <p tuiSubtitle>ID: {{ userId() }}</p>
+      </hgroup>
+      <aside tuiAccessories>
+        <!--          <tui-badge-notification>1</tui-badge-notification>-->
+        <!--
+                  <button tuiButton type="button">
+                    Button
+                  </button>
+        -->
+      </aside>
+    }
+  </header>
+  <div tuiDescription>Description of the user here.</div>
+</div>

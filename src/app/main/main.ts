@@ -1,5 +1,5 @@
 import { KeyValuePipe, NgTemplateOutlet } from '@angular/common';
-import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { type TuiCountryIsoCode } from '@taiga-ui/i18n';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink, RouterOutlet, UrlTree } from '@angular/router';
@@ -11,7 +11,7 @@ import {
   TuiChevron,
   TuiDataListDropdownManager,
   TuiFade,
-  TuiSwitch
+  TuiSwitch,
 } from '@taiga-ui/kit';
 import { TuiNavigation } from '@taiga-ui/layout';
 import { TUI_COUNTRIES } from '@taiga-ui/kit/tokens';
@@ -42,7 +42,6 @@ const ICON =
   ],
   templateUrl: './main.html',
   styleUrl: './main.less',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class Main {
   protected readonly router = inject(Router);
